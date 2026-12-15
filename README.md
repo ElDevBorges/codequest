@@ -55,7 +55,7 @@ A experiência é apoiada em **gamificação** (progresso por etapas, exercício
 - [@ElDevBorges](https://github.com/ElDevBorges) — backend
 - [@Potito232](https://github.com/Potito232) — frontend
 - [@Thalys98](https://github.com/Thalys98) — frontend
-- [@Pietro530](https://github.com/Pietro530)
+- [@Pietro530](https://github.com/Pietro530) — PO (Product Owner)
 
 ## Autor
 
