@@ -49,6 +49,14 @@ A experiência é apoiada em **gamificação** (progresso por etapas, exercício
 - Feedback que explica o erro ensina mais do que só marcar errado.
 - Apresentar o produto (pitch final) exigiu traduzir a plataforma em uma história simples: quem perde sem orientação, e como a jornada guiada resolve.
 
+## Equipe
+
+- [@FilipeRosar](https://github.com/FilipeRosar) — tech leader
+- [@ElDevBorges](https://github.com/ElDevBorges) — backend
+- [@Potito232](https://github.com/Potito232) — frontend
+- [@Thalys98](https://github.com/Thalys98) — frontend
+- [@Pietro530](https://github.com/Pietro530)
+
 ## Autor
 
 **Luiz Felipe Borges** — desenvolvedor back-end Java/Spring Boot, formado em Análise e Desenvolvimento de Sistemas e técnico em Desenvolvimento de Sistemas (Firjan SENAI).
