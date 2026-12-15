@@ -4,6 +4,8 @@ Plataforma de **jornada guiada para carreiras em tecnologia**: em vez de deixar 
 
 > O código-fonte deste projeto é privado. Este repositório público é o estudo de caso: problema, solução, funcionalidades e aprendizados.
 
+Projeto idealizado e construído em equipe, como projeto integrador do curso técnico em Desenvolvimento de Sistemas (Firjan SENAI).
+
 ## O problema
 
 Quem tenta entrar em tecnologia sem ninguém guiando costuma travar antes de começar: não sabe por onde começar, estuda na ordem errada, desanima e desiste. Isso gera perda para a pessoa, para as empresas que não encontram profissionais e para as instituições que formam sem conseguir reter o aluno.
@@ -56,9 +58,3 @@ A experiência é apoiada em **gamificação** (progresso por etapas, exercício
 - [@Potito232](https://github.com/Potito232) — frontend
 - [@Thalys98](https://github.com/Thalys98) — frontend
 - [@Pietro530](https://github.com/Pietro530) — PO (Product Owner)
-
-## Autor
-
-**Luiz Felipe Borges** — desenvolvedor back-end Java/Spring Boot, formado em Análise e Desenvolvimento de Sistemas e técnico em Desenvolvimento de Sistemas (Firjan SENAI).
-
-[LinkedIn](https://www.linkedin.com/in/luizfelipeborgesb) · [GitHub](https://github.com/ElDevBorges)
