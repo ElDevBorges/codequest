@@ -26,6 +26,16 @@ A experiência é apoiada em **gamificação** (progresso por etapas, exercício
 - **Correção com feedback explicativo**: a resposta não é só "certo/errado" — a plataforma explica o que faltou (ex.: "o pseudocódigo não inicia a contagem em momento específico... falta definir o momento inicial").
 - **Progresso visível**: etapas concluídas, disponíveis e bloqueadas, para a pessoa sempre saber onde está e qual é o próximo passo.
 
+## A plataforma
+
+![Desafio de lógica guiado passo a passo, com editor de pseudocódigo](assets/desafio-logica.png)
+
+*Desafio quebrado em passos, com resumo, exemplo e editor de pseudocódigo em português.*
+
+![Correção com feedback explicativo](assets/feedback-correcao.png)
+
+*Correção que explica o que faltou, não só marca errado.*
+
 ## Aprendizados
 
 - Quebrar um problema em passos pequenos e guiados reduz o travamento de quem está começando — a pessoa avança um passo de cada vez, sem precisar enxergar a solução inteira de uma vez.
