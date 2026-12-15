@@ -36,7 +36,14 @@ A experiência é apoiada em **gamificação** (progresso por etapas, exercício
 
 *Correção que explica o que faltou, não só marca errado.*
 
-## Aprendizados
+## Stack
+
+- **Back-end:** Java, Spring Boot
+- **Front-end:** TypeScript, Vue.js, React Flow
+- **Banco de dados:** PostgreSQL, Flyway (migrações versionadas)
+- **Infra:** Docker
+
+  ## Aprendizados
 
 - Quebrar um problema em passos pequenos e guiados reduz o travamento de quem está começando — a pessoa avança um passo de cada vez, sem precisar enxergar a solução inteira de uma vez.
 - Feedback que explica o erro ensina mais do que só marcar errado.
